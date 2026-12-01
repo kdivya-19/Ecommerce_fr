@@ -1,0 +1,10 @@
+.single-navbar{
+    width: 100%;
+    height: 70px;
+    background: #a7a4ed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
