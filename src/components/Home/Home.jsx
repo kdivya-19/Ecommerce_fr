@@ -15,7 +15,7 @@ function Home({cartLength}) {
   // const [filteredData, setFilteredData]=useState(allProducts)
   useEffect(()=>{
     const displyDetails=async ()=>{
-      let res=await fetch("http://localhost:8080/products")
+      let res=await fetch("https://ecommerce-1-ryq5.onrender.com/products")
       let data=await res.json()
       if(res.ok){
         setAllproducts(data)

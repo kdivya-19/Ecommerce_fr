@@ -26,14 +26,14 @@ function Register() {
             return;
         }
 
-        const userRes = await fetch(`http://localhost:8080/users/email/${email}`);
+        const userRes = await fetch(`https://ecommerce-1-ryq5.onrender.com/users/email/${email}`);
 
         if (userRes.ok) {
             setExists(true);
             return;
         }
 
-        const res = await fetch("http://localhost:8080/users", {
+        const res = await fetch("https://ecommerce-1-ryq5.onrender.com/users", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

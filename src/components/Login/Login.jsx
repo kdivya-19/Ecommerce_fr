@@ -25,7 +25,7 @@ function Login() {
 
           try {
 
-              const res = await fetch("http://localhost:8080/users/login", {
+              const res = await fetch("https://ecommerce-1-ryq5.onrender.com/users/login", {
                   method: "POST",
                   headers: {
                       "Content-Type": "application/json"

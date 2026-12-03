@@ -39,7 +39,7 @@ function SingleProduct() {
 
         const fetchData=async ()=>{
 
-            let res=await fetch(`http://localhost:8080/products/${id}`)
+            let res=await fetch(`https://ecommerce-1-ryq5.onrender.com/products/${id}`)
             let data=await res.json()
             if(res.ok){
                 console.log(data.title);
@@ -54,7 +54,7 @@ function SingleProduct() {
         }
 
         const fetchData2=async (sproduct)=>{
-            let res=await fetch("http://localhost:8080/products") 
+            let res=await fetch("https://ecommerce-1-ryq5.onrender.com/products") 
             let data=await res.json()
             if(res.ok){
                 console.log(data);
@@ -98,7 +98,7 @@ function SingleProduct() {
 
         try {
 
-            const res = await fetch("http://localhost:8080/cart", {
+            const res = await fetch("https://ecommerce-1-ryq5.onrender.com/cart", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"

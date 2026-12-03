@@ -18,7 +18,7 @@ function Orders() {
             try {
 
                 const res = await fetch(
-                    `http://localhost:8080/orders/user/${user.id}`
+                    `https://ecommerce-1-ryq5.onrender.com/orders/user/${user.id}`
                 );
 
                 if (res.ok) {

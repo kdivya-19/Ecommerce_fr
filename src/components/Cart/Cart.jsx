@@ -39,7 +39,7 @@ function Cart() {
         const fetchCart = async () => {
             try {
                 const res = await fetch(
-                    `http://localhost:8080/cart/user/${user.id}`
+                    `https://ecommerce-1-ryq5.onrender.com/cart/user/${user.id}`
                 );
 
                 if (!res.ok) {
@@ -93,7 +93,7 @@ function Cart() {
         try {
 
             const res = await fetch(
-                `http://localhost:8080/cart/${item.cartItemId}`,
+                `https://ecommerce-1-ryq5.onrender.com/cart/${item.cartItemId}`,
                 {
                     method: "DELETE"
                 }
@@ -139,7 +139,7 @@ function Cart() {
         try {
 
             const res = await fetch(
-                `http://localhost:8080/cart/${item.cartItemId}`,
+                `https://ecommerce-1-ryq5.onrender.com/cart/${item.cartItemId}`,
                 {
                     method: "PUT",
 
@@ -185,7 +185,7 @@ function Cart() {
         try {
 
             const res = await fetch(
-                `http://localhost:8080/cart/${item.cartItemId}`,
+                `https://ecommerce-1-ryq5.onrender.com/cart/${item.cartItemId}`,
                 {
                     method: "PUT",
 
@@ -255,7 +255,7 @@ function Cart() {
         try {
 
             const res = await fetch(
-                "http://localhost:8080/orders",
+                "https://ecommerce-1-ryq5.onrender.com/orders",
                 {
                     method: "POST",
 
@@ -281,7 +281,7 @@ function Cart() {
                 // Clear cart from backend
 
                 const cartRes = await fetch(
-                    `http://localhost:8080/cart/user/${user.id}`,
+                    `https://ecommerce-1-ryq5.onrender.com/cart/user/${user.id}`,
                     {
                         method: "DELETE"
                     }
